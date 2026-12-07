@@ -1,1 +1,340 @@
-{"actions":{"resetDemo":"Reset demo data","resetSure":"Click again to confirm reset"},"app":{"name":"Project Dashboard","tagline":"Every project, one view."},"card":{"budget":"Budget","end":"Ends","milestones":"Milestones","progress":"Progress","start":"Starts","tasksDone":"tasks done","team":"Team","viewDetails":"View details"},"detail":{"addTask":"Add task","back":"Back to projects","budgetBreakdown":"Budget breakdown","budgetUsedOf":"used of","markDone":"Mark done","milestones":"Milestones","noTasks":"No tasks yet — add the first one below.","overview":"Overview","remaining":"remaining","spent":"spent","taskPlaceholder":"New task title…","tasks":"Tasks","team":"Team"},"empty":{"body":"Try a different status or search term.","clear":"Clear filters","title":"No projects match your filters"},"filters":{"all":"All","atRisk":"At risk","clear":"Clear filters","delayed":"Delayed","of":"of","onTrack":"On track","projects":"projects","searchPlaceholder":"Search projects…","showing":"Showing","title":"Projects"},"footer":{"demo":"Demo data — all projects are sample content stored only in your browser.","madeWith":"Project Dashboard · built with React + Tailwind"},"form":{"budgetPlaceholder":"e.g. 50000","budgetTotal":"Total budget (USD)","cancel":"Cancel","create":"Create project","description":"Description","descriptionPlaceholder":"What is this project about?","endDate":"End date","name":"Project name","namePlaceholder":"e.g. Website redesign","required":"Please fill in the project name, budget, and dates.","startDate":"Start date","status":"Status","team":"Team members","teamHint":"Comma-separated names, e.g. Sara, Omar, Lina","teamPlaceholder":"Sara, Omar, Lina","title":"New project"},"header":{"greeting":"Project overview","newProject":"New project","subtitle":"Track progress, budgets, and milestones across all your projects."},"nav":{"dashboard":"Dashboard","timeline":"Timeline"},"stats":{"activeProjects":"Active projects","atRisk":"At risk","avgProgress":"Average progress","budgetUsed":"Budget used","budgetUsedSub":"of total budget spent","delayed":"Delayed","of":"of","onTrack":"On track","totalProjects":"Total projects"},"status":{"atRisk":"At risk","delayed":"Delayed","onTrack":"On track"},"timeline":{"end":"End","start":"Start","subtitle":"All projects on one shared timeline","title":"Timeline"}}
+{
+  "nav": {
+    "links": [
+      "Delivery",
+      "Capacity",
+      "Pricing"
+    ],
+    "cta": "See a live project",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Delivery tracking",
+    "title": "The project dashboard your client can read.",
+    "subtitle": "Kestrel turns a messy backlog into a dated plan, flags the milestone that will slip three weeks before it does, and gives the client a link instead of a Friday email.",
+    "cta": "Plan a project",
+    "secondary": "Open a sample",
+    "note": "Imports from Jira, Linear, Asana and a spreadsheet.",
+    "panel": {
+      "title": "Atlas rollout · 6 weeks left",
+      "chartTitle": "Burndown against plan",
+      "colName": "Milestone",
+      "colOwner": "Lead",
+      "colStatus": "Status",
+      "colValue": "Date",
+      "kpis": [
+        {
+          "label": "On track",
+          "value": "9",
+          "delta": "+2"
+        },
+        {
+          "label": "At risk",
+          "value": "2",
+          "delta": "-1"
+        },
+        {
+          "label": "Slip",
+          "value": "11 days",
+          "delta": "-6"
+        },
+        {
+          "label": "Utilisation",
+          "value": "84%",
+          "delta": "+3"
+        }
+      ],
+      "bars": [
+        92,
+        84,
+        78,
+        66,
+        58,
+        44,
+        30
+      ],
+      "rows": [
+        {
+          "name": "Data migration",
+          "owner": "Rana",
+          "status": "On track",
+          "tone": "good",
+          "value": "12 Dec"
+        },
+        {
+          "name": "SSO cutover",
+          "owner": "Bassel",
+          "status": "At risk",
+          "tone": "warn",
+          "value": "18 Dec"
+        },
+        {
+          "name": "UAT — finance",
+          "owner": "Rana",
+          "status": "Slip",
+          "tone": "bad",
+          "value": "04 Jan"
+        },
+        {
+          "name": "Training",
+          "owner": "Hala",
+          "status": "On track",
+          "tone": "good",
+          "value": "09 Jan"
+        }
+      ]
+    }
+  },
+  "kpis": {
+    "items": [
+      {
+        "value": "3 wks",
+        "label": "Early warning",
+        "delta": "before a slip"
+      },
+      {
+        "value": "1 link",
+        "label": "For the client",
+        "delta": "no login needed"
+      },
+      {
+        "value": "40%",
+        "label": "Fewer status calls",
+        "delta": "first quarter"
+      },
+      {
+        "value": "12 min",
+        "label": "To first plan",
+        "delta": "from Jira"
+      }
+    ]
+  },
+  "tabs": {
+    "eyebrow": "How it works",
+    "title": "Plan, watch, explain",
+    "items": [
+      {
+        "label": "Plan",
+        "title": "A dated plan, not a pile",
+        "body": "Kestrel reads your tickets, groups them by milestone and dates them against the team's real capacity, including holidays.",
+        "bullets": [
+          "Capacity from your calendar",
+          "Dependencies respected",
+          "Drag to re-plan"
+        ]
+      },
+      {
+        "label": "Watch",
+        "title": "The slip, three weeks early",
+        "body": "Velocity, blocked work and unplanned interrupts are tracked daily. When a milestone stops being reachable, Kestrel says so and shows which two things to cut.",
+        "bullets": [
+          "Daily re-forecast",
+          "Cut options ranked",
+          "Slack and email alerts"
+        ]
+      },
+      {
+        "label": "Explain",
+        "title": "A client link that answers itself",
+        "body": "One read-only page with milestones, dates and what changed since last week. No seats, no login, no Friday email.",
+        "bullets": [
+          "Read-only client view",
+          "Change log per week",
+          "Arabic and English"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "For the delivery lead",
+    "title": "Built by people who ran projects",
+    "intro": "The parts of project management that survive contact with a client.",
+    "items": [
+      {
+        "title": "One plan, not two truths",
+        "body": "The plan the team works from is the plan the client sees. No parallel spreadsheet in a different colour."
+      },
+      {
+        "title": "Interrupts count",
+        "body": "Unplanned work is logged as a category, so capacity conversations stop being about opinion."
+      },
+      {
+        "title": "Dependencies you can see",
+        "body": "A milestone that waits on another is drawn as waiting, so nobody promises a date that depends on an unfinished migration."
+      },
+      {
+        "title": "Arabic project plans",
+        "body": "Milestones, notes and client pages in Arabic, right to left, with the same dates."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "Why we built it",
+    "title": "Two weeks of a project went into reporting it",
+    "body": "A delivery lead we worked with spent every Thursday rebuilding the same status deck from four tools. Kestrel started as a script that generated that deck from Jira, then grew a plan the client could open on a Monday without asking anyone.",
+    "bullets": [
+      "Piloted on three enterprise rollouts",
+      "Plans rebuilt daily from source tools",
+      "No double entry"
+    ],
+    "photoAlt": "A delivery team reviewing a plan on a wall",
+    "caption": "Rollout review, New Cairo"
+  },
+  "integrations": {
+    "title": "Reads from what the team uses",
+    "items": [
+      "Jira",
+      "Linear",
+      "Asana",
+      "GitHub",
+      "Google Calendar",
+      "Slack",
+      "Notion",
+      "Excel"
+    ]
+  },
+  "proof": {
+    "quote": "The client stopped asking for status calls because the link answered the question. That alone gave the team back a day a week.",
+    "attribution": "Rana Halim",
+    "role": "Delivery director, systems integrator"
+  },
+  "plans": {
+    "eyebrow": "Pricing",
+    "title": "Per active project",
+    "intro": "Client links are free and unlimited. You pay for projects you are delivering.",
+    "badge": "First project free",
+    "items": [
+      {
+        "name": "One",
+        "price": "$29",
+        "period": "/ project / month",
+        "blurb": "A single rollout",
+        "features": [
+          "Unlimited client links",
+          "Daily re-forecast",
+          "Slack alerts",
+          "Export to PDF"
+        ],
+        "cta": "Start free",
+        "featured": false
+      },
+      {
+        "name": "Studio",
+        "price": "$99",
+        "period": "/ month",
+        "blurb": "Up to 8 projects",
+        "features": [
+          "Portfolio view",
+          "Capacity across teams",
+          "Change log",
+          "Arabic plans",
+          "Priority support"
+        ],
+        "cta": "Plan a project",
+        "featured": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Talk to us",
+        "period": "",
+        "blurb": "Regulated rollouts",
+        "features": [
+          "SSO and SCIM",
+          "Self-hosted option",
+          "Audit trail",
+          "Named engineer"
+        ],
+        "cta": "Talk to us",
+        "featured": false
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Asked by delivery leads",
+    "items": [
+      {
+        "q": "Does it write back into Jira?",
+        "a": "Only if you ask it to. Dates can sync one way or both, and every sync is logged."
+      },
+      {
+        "q": "What if our estimates are bad?",
+        "a": "Most are. Kestrel re-forecasts from actual throughput after two weeks and stops trusting the original estimate."
+      },
+      {
+        "q": "Can clients see internal tickets?",
+        "a": "No. The client link shows milestones you publish, not the tickets behind them."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Next",
+    "title": "Bring one project and its real dates",
+    "body": "Import a live project and we will re-forecast it against your team's actual capacity, then show you the milestone that is already late.",
+    "bullets": [
+      "30 minutes",
+      "Your project, not a demo",
+      "Keep the plan either way"
+    ],
+    "note": "Read-only access is enough."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Work email",
+    "message": "Tool and project size",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@studio.com",
+    "messagePlaceholder": "Jira, 14 people, 3 rollouts",
+    "submit": "Plan a project",
+    "success": "Received. We will reply with a time and a read-only link.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Kestrel turns a backlog into a dated plan, warns about a slip three weeks early and gives the client a link instead of a status deck.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          "Delivery plan",
+          "Capacity",
+          "Client links",
+          "Integrations"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Customers",
+          "Security",
+          "Status"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "See a live project",
+          "Support",
+          "LinkedIn"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Kestrel, Cairo",
+    "top": "Back to top",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "KESTREL — The project dashboard your client can read.",
+    "description": "Kestrel turns a messy backlog into a dated plan, flags the milestone that will slip three weeks before it does, and gives the client a link instead of a Friday email."
+  }
+}
